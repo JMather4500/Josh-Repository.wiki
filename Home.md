@@ -1,5 +1,19 @@
 Welcome to the Josh-Repository wiki!
 
+Assignment Task
+Mytask is to develop a basic console application that will emulate the main features of a music streaming service
+such as Spotify or Apple Music. I need to code a basic application that is able to store a list of song objects. Each
+song object should be able to store the artist’s name, the song title and the current number of times the song has
+been played.
+
+My application should have the following features:
+1. Add a new song to the list of songs
+2. Remove a song from the list of songs
+3. Print a list of all the songs stored
+4. Print a list of songs over a given number of plays 
+
+
+
 I created an array list and printed it to test
 ![image](https://user-images.githubusercontent.com/114746562/197349431-ee570430-c4d1-4659-b1f7-3734f228f20b.png)
 
