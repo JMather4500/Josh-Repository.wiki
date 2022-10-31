@@ -36,3 +36,6 @@ attempted to add the times played value
 
 turned array lists into hash maps
 ![image](https://user-images.githubusercontent.com/114746562/198166741-6dcf6e0a-fc21-48f5-897a-203bb2e95b54.png)
+
+I attempted to remove a song but the code only let me input a string and did not respond different ly if the string was correct and kept looping the same part of the if statement:
+![image](https://user-images.githubusercontent.com/114746562/199023696-f67155dd-54ef-44db-a33e-1603736b7d0a.png)
