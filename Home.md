@@ -28,8 +28,6 @@ Display songs (3)
 
 I need to make the code remember that I've added a song
 
-attempted to add the times played value
-![image](https://user-images.githubusercontent.com/114746562/198166916-562fdad7-6e54-4c0f-a93d-ad1aa580da81.png)
 
 turned array lists into hash maps
 ![image](https://user-images.githubusercontent.com/114746562/198166741-6dcf6e0a-fc21-48f5-897a-203bb2e95b54.png)
