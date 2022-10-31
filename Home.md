@@ -33,3 +33,5 @@ I attempted to remove a song but the code only let me input a string and did not
 ![image](https://user-images.githubusercontent.com/114746562/199023696-f67155dd-54ef-44db-a33e-1603736b7d0a.png)
 
 I have setup a while loop that gives the user the ability to end the program:
+![image](https://user-images.githubusercontent.com/114746562/199025451-fd83b867-cb86-4c1f-afb1-fea036fbba40.png)
+
