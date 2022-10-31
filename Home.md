@@ -31,3 +31,5 @@ I need to make the code remember that I've added a song
 
 I attempted to remove a song but the code only let me input a string and did not respond different ly if the string was correct and kept looping the same part of the if statement:
 ![image](https://user-images.githubusercontent.com/114746562/199023696-f67155dd-54ef-44db-a33e-1603736b7d0a.png)
+
+I have setup a while loop that gives the user the ability to end the program:
