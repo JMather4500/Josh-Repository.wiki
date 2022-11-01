@@ -41,4 +41,7 @@ remove song does not work
 Whoops
 ![image](https://user-images.githubusercontent.com/114746562/199248700-ea370b43-1ddb-4f0e-8cc0-114f4151934d.png)
 
+Getting a strange error when I attempt to print the code
+![image](https://user-images.githubusercontent.com/114746562/199262907-356e1c30-182a-4271-b6d7-8382091a6d84.png)
+
 
