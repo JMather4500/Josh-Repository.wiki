@@ -38,4 +38,7 @@ I have setup a while loop that gives the user the ability to end the program:
 remove song does not work
 ![image](https://user-images.githubusercontent.com/114746562/199245900-65c7e07c-2ec8-4db9-b654-37f91ae6fe51.png)
 
+Whoops
+![image](https://user-images.githubusercontent.com/114746562/199248700-ea370b43-1ddb-4f0e-8cc0-114f4151934d.png)
+
 
