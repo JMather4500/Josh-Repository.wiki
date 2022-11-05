@@ -44,4 +44,8 @@ Whoops
 Getting a strange error when I attempt to print the code
 ![image](https://user-images.githubusercontent.com/114746562/199262907-356e1c30-182a-4271-b6d7-8382091a6d84.png)
 
+I managed to add user input into the array list
+![image](https://user-images.githubusercontent.com/114746562/200126491-c031b0e8-6bfc-4064-9d29-fc8226da4d72.png)
+
+
 
