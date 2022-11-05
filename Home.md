@@ -47,5 +47,8 @@ Getting a strange error when I attempt to print the code
 I managed to add user input into the array list
 ![image](https://user-images.githubusercontent.com/114746562/200126491-c031b0e8-6bfc-4064-9d29-fc8226da4d72.png)
 
+I am having trouble removing entries from the array list
+![image](https://user-images.githubusercontent.com/114746562/200131008-8ef74104-8a8a-40b2-9eb3-1f18e8099637.png)
+
 
 
