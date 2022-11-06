@@ -50,5 +50,7 @@ I managed to add user input into the array list
 I am having trouble removing entries from the array list
 ![image](https://user-images.githubusercontent.com/114746562/200131008-8ef74104-8a8a-40b2-9eb3-1f18e8099637.png)
 
+I got this error when I attempted to remove a song
+![image](https://user-images.githubusercontent.com/114746562/200177003-83ea834a-ccd9-4707-97c6-4d170e8bf8e5.png)
 
 
