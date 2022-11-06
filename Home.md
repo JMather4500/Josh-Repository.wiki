@@ -53,4 +53,8 @@ I am having trouble removing entries from the array list
 I got this error when I attempted to remove a song
 ![image](https://user-images.githubusercontent.com/114746562/200177003-83ea834a-ccd9-4707-97c6-4d170e8bf8e5.png)
 
+I experemented with the error to check if I had to enter the exact thing the terminal says but that was not the case
+![image](https://user-images.githubusercontent.com/114746562/200177220-d826321e-0b8e-491f-9b0b-4fded7a640d8.png)
+
+
 
