@@ -59,4 +59,27 @@ I experimented with the error to check if I had to enter the exact thing the ter
 I got remove song working:
 ![image](https://user-images.githubusercontent.com/114746562/200181772-e503d8e5-6ab5-43c7-b424-70319def1b22.png)
 
+---------------------------------------Here I am showing each command working----------------------------------------------
+Start:
+![image](https://user-images.githubusercontent.com/114746562/200195625-0e1915bd-6952-41c9-ae4f-e72f75f787a7.png)
+
+1: Add song and show all songs
+![image](https://user-images.githubusercontent.com/114746562/200195729-d601de31-2ea5-4917-8ffe-b9fb7232015c.png)
+
+2:Remove Songs and show all songs
+![image](https://user-images.githubusercontent.com/114746562/200195762-7b245cc0-75f6-4f1c-a944-05471348eaea.png)
+
+3: Show songs over a value entered by the user
+![image](https://user-images.githubusercontent.com/114746562/200195836-48df46e7-4f73-467d-b153-9e2158007ead.png)
+
+4: End program
+![image](https://user-images.githubusercontent.com/114746562/200195873-a56d3d3c-110f-4086-ba2a-3482123a77fa.png)
+
+
+
+
+
+
+
+
 
