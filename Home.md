@@ -76,8 +76,11 @@ Start:
 ![image](https://user-images.githubusercontent.com/114746562/200195873-a56d3d3c-110f-4086-ba2a-3482123a77fa.png)
 
 
+Errors--
+An error I found that I couldn't fix was that if the user chooses a song to remove that is not in the array list an error message is received
+![image](https://user-images.githubusercontent.com/114746562/200308763-f245a816-8af1-43e0-9e23-e9a931032b3d.png)
 
-
+In the future I would make the code respond with a custom error message for the user. This would be something like: "Input not recognised, please enter a valid value"
 
 
 
